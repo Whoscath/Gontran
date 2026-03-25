@@ -1,0 +1,5 @@
+{
+  "name": "Gontran - Cathleen's Voice Agent",
+  "description": "A sassy and classy voice agent that answers questions about Cathleen's professional background.",
+  "requestFramePermissions": ["microphone"]
+}
